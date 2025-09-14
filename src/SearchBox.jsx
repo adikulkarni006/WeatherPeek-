@@ -42,15 +42,17 @@ export default function SearchBox({ updateInfo }) {
     };
 
     let handleSubmit = async (evt) => {
+        evt.preventDefault();
         try {
         setError(false);
-        evt.preventDefault();
         console.log(city);
-        setCity("");
+
         let newInfo = await getWeatherInfo();
         updateInfo(newInfo);
+        
+        setCity("");
     } catch (err) {
-        setError("true");
+        setError(true);
     }
     };
 

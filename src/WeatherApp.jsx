@@ -20,7 +20,7 @@ export default function WeatherApp() {
 
     return (
         <div style={{ textAlign: "center" }}>
-            <h2>WeatherPeek ☀️🌧️</h2>
+            <h2>WeatherPeek ❄️🌧️</h2>
             <SearchBox updateInfo={updateInfo}/>
             <InfoBox info={weatherInfo} />
         </div>
